@@ -1,0 +1,79 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+:root {
+    --accent: #d63384; 
+    --nav1: #0f172a; 
+    --nav2: #1e293b; 
+}
+
+.nav-gradient {
+    background: linear-gradient(90deg, var(--nav1), var(--nav2));
+}
+
+.accent {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.hero {
+    padding-top: 28px;
+}
+
+.form-card {
+    max-width: 980px;
+    border-radius: 14px;
+    border: 1px solid rgba(0,0,0,0.06);
+    background: #ffffff;
+}
+
+.output-box {
+    min-height: 180px;
+    border: 1px solid rgba(0,0,0,0.12);
+    border-radius: 10px;
+    background: #fff;
+    padding: 18px;
+    display: flex;
+    align-items: center; 
+    justify-content: center; 
+}
+
+.output-text {
+    margin: 0;
+    width: 100%;
+    text-align: center; 
+    white-space: pre-wrap; 
+    word-break: break-word;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    font-size: 1.05rem;
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+    .btn-primary:hover {
+        background-color: #1d4ed8;
+        border-color: #1d4ed8;
+    }

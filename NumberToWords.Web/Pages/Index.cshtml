@@ -1,0 +1,52 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Number to Words";
+}
+
+<div class="hero text-center mb-4">
+    <h1 class="display-5 fw-semibold mb-2">Number to Words</h1>
+    <p class="lead text-muted mb-0">
+        Enter a number like <span class="accent">123.45</span> and convert it to words.
+    </p>
+</div>
+
+<div class="card shadow-sm p-4 mx-auto form-card">
+    <form method="post" class="mb-4">
+        <div class="mb-2">
+            <label class="form-label fw-semibold" asp-for="Input">Amount</label>
+
+            <div class="input-group input-group-lg">
+                <span class="input-group-text">$</span>
+                <input asp-for="Input" class="form-control" placeholder="e.g. 55901.22" />
+            </div>
+
+            <div class="form-text">
+                Valid: digits, optional dot decimal, optional leading minus. Rounded to 2 decimals.
+            </div>
+        </div>
+
+        <div class="d-flex gap-2 mt-3">
+            <button type="submit" class="btn btn-primary btn-lg px-4">Convert</button>
+            <a class="btn btn-outline-secondary btn-lg px-4" href="/">Reset</a>
+        </div>
+    </form>
+
+    <div class="mb-2">
+        <label class="form-label fw-semibold">Output</label>
+
+       
+        <div class="output-box">
+            <pre class="output-text">@Model.Output</pre>
+        </div>
+    </div>
+
+    @if (!string.IsNullOrWhiteSpace(Model.Error))
+    {
+        <div class="alert alert-danger mt-3 mb-0">
+            @Model.Error
+        </div>
+    }
+
+    
+</div>
